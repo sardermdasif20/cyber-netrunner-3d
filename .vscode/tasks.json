@@ -1,0 +1,20 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build C++ Engine (Windows 64-bit Static)",
+            "type": "shell",
+            "command": "g++ -O3 -std=c++17 -shared -static src/engine.cpp -o engine.dll",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Build C++ Engine (Linux/macOS)",
+            "type": "shell",
+            "command": "g++ -O3 -std=c++17 -shared -fPIC src/engine.cpp -o libengine.so",
+            "group": "build"
+        }
+    ]
+}
