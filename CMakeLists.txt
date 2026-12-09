@@ -8,6 +8,7 @@ include_directories(include)
 add_library(engine SHARED src/engine.cpp)
 
 if(MINGW)
+    set_target_properties(engine PROPERTIES PREFIX "")
     target_link_options(engine PRIVATE -static)
 endif()
 
