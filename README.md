@@ -50,3 +50,8 @@
 Run the one-click build and launch script:
 ```powershell
 .\build.bat
+```
+
+### Build the engine with CMake
+
+From the repository root, run `cmake -S . -B build` followed by `cmake --build build`. With a single-configuration generator, the shared library is written beside `main.py`. Launch the interface with `python main.py` using a Python installation with Tk support.
